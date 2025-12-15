@@ -1,5 +1,10 @@
-
-
+/****************************
+* Problem Name: takkfyrirmig
+ * Problem URL:  https://open.kattis.com/problems/takkfyrirmig
+ * Author:       Glenn Sutherland
+ * Date:         2025-12-14
+ */
+use std::io::{self, BufRead};
 fn main() {
     // Lock the standard input for efficiency (avoids relocking on every iteration)
     let stdin = io::stdin();

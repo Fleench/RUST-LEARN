@@ -1,3 +1,9 @@
+/****************************
+* Problem Name: takkfyrirmig
+ * Problem URL:  https://open.kattis.com/problems/takkfyrirmig
+ * Author:       Glenn Sutherland
+ * Date:         2025-12-14
+ */
 use std::io::{self, BufRead};
 
 fn main() {

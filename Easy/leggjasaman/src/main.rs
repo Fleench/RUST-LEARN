@@ -1,3 +1,9 @@
+/****************************
+* Problem Name: leggjasaman
+ * Problem URL:  https://open.kattis.com/problems/leggjasaman
+ * Author:       Glenn Sutherland
+ * Date:         2025-12-15
+ */
 use std::io::{self, BufRead};
 fn main() {
     // Lock the standard input for efficiency (avoids relocking on every iteration)
